@@ -24,4 +24,7 @@ dist-ssr
 *.sw?
 
 .env
-*.pptx
+.env.*
+!.env.example
+.vercel
+~$*
